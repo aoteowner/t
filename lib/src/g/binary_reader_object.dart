@@ -1,5 +1,3 @@
-
-
 import 'package:t/src/binary_reader.dart';
 import 'package:t/src/core.dart';
 import 'package:t/src/g/end_to_end.dart';

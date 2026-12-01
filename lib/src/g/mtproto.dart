@@ -1,4 +1,3 @@
-
 import 'dart:typed_data';
 
 import 'package:t/src/binary_reader.dart';
@@ -16,7 +15,7 @@ class ResPQ extends ResPQBase {
     required this.serverNonce,
     required this.pq,
     required this.serverPublicKeyFingerprints,
-  }) ;
+  });
 
   /// Deserialize.
   factory ResPQ.deserialize(BinaryReader reader) {
@@ -94,7 +93,7 @@ class PQInnerDataDc extends PQInnerDataBase {
     required this.serverNonce,
     required this.newNonce,
     required this.dc,
-  }) ;
+  });
 
   /// Deserialize.
   factory PQInnerDataDc.deserialize(BinaryReader reader) {
@@ -196,7 +195,7 @@ class PQInnerDataTempDc extends PQInnerDataBase {
     required this.newNonce,
     required this.dc,
     required this.expiresIn,
-  }) ;
+  });
 
   /// Deserialize.
   factory PQInnerDataTempDc.deserialize(BinaryReader reader) {
@@ -302,7 +301,7 @@ class ServerDHParamsOk extends ServerDHParamsBase {
     required this.nonce,
     required this.serverNonce,
     required this.encryptedAnswer,
-  }) ;
+  });
 
   /// Deserialize.
   factory ServerDHParamsOk.deserialize(BinaryReader reader) {
@@ -372,7 +371,7 @@ class ServerDHInnerData extends ServerDHInnerDataBase {
     required this.dhPrime,
     required this.gA,
     required this.serverTime,
-  }) ;
+  });
 
   /// Deserialize.
   factory ServerDHInnerData.deserialize(BinaryReader reader) {
@@ -463,7 +462,7 @@ class ClientDHInnerData extends ClientDHInnerDataBase {
     required this.serverNonce,
     required this.retryId,
     required this.gB,
-  }) ;
+  });
 
   /// Deserialize.
   factory ClientDHInnerData.deserialize(BinaryReader reader) {
@@ -539,7 +538,7 @@ class DhGenOk extends SetClientDHParamsAnswerBase {
     required this.nonce,
     required this.serverNonce,
     required this.newNonceHash1,
-  }) ;
+  });
 
   /// Deserialize.
   factory DhGenOk.deserialize(BinaryReader reader) {
@@ -606,7 +605,7 @@ class DhGenRetry extends SetClientDHParamsAnswerBase {
     required this.nonce,
     required this.serverNonce,
     required this.newNonceHash2,
-  }) ;
+  });
 
   /// Deserialize.
   factory DhGenRetry.deserialize(BinaryReader reader) {
@@ -673,7 +672,7 @@ class DhGenFail extends SetClientDHParamsAnswerBase {
     required this.nonce,
     required this.serverNonce,
     required this.newNonceHash3,
-  }) ;
+  });
 
   /// Deserialize.
   factory DhGenFail.deserialize(BinaryReader reader) {
@@ -742,7 +741,7 @@ class BindAuthKeyInner extends BindAuthKeyInnerBase {
     required this.permAuthKeyId,
     required this.tempSessionId,
     required this.expiresAt,
-  }) ;
+  });
 
   /// Deserialize.
   factory BindAuthKeyInner.deserialize(BinaryReader reader) {
@@ -830,7 +829,7 @@ class RpcResult extends RpcResultBase {
   const RpcResult({
     required this.reqMsgId,
     required this.result,
-  }) ;
+  });
 
   /// Deserialize.
   factory RpcResult.deserialize(BinaryReader reader) {
@@ -891,7 +890,7 @@ class RpcError extends RpcErrorBase {
   const RpcError({
     required this.errorCode,
     required this.errorMessage,
-  }) ;
+  });
 
   /// Deserialize.
   factory RpcError.deserialize(BinaryReader reader) {
@@ -949,7 +948,7 @@ class RpcError extends RpcErrorBase {
 /// ID: `5e2ad36e`.
 class RpcAnswerUnknown extends RpcDropAnswerBase {
   /// Rpc Answer Unknown constructor.
-  const RpcAnswerUnknown() ;
+  const RpcAnswerUnknown();
 
   /// Deserialize.
   factory RpcAnswerUnknown.deserialize(BinaryReader reader) {
@@ -986,7 +985,7 @@ class RpcAnswerUnknown extends RpcDropAnswerBase {
 /// ID: `cd78e586`.
 class RpcAnswerDroppedRunning extends RpcDropAnswerBase {
   /// Rpc Answer Dropped Running constructor.
-  const RpcAnswerDroppedRunning() ;
+  const RpcAnswerDroppedRunning();
 
   /// Deserialize.
   factory RpcAnswerDroppedRunning.deserialize(BinaryReader reader) {
@@ -1027,7 +1026,7 @@ class RpcAnswerDropped extends RpcDropAnswerBase {
     required this.msgId,
     required this.seqNo,
     required this.bytes,
-  }) ;
+  });
 
   /// Deserialize.
   factory RpcAnswerDropped.deserialize(BinaryReader reader) {
@@ -1100,7 +1099,7 @@ class FutureSalt extends FutureSaltBase {
     required this.validSince,
     required this.validUntil,
     required this.salt,
-  }) ;
+  });
 
   /// Deserialize.
   factory FutureSalt.deserialize(BinaryReader reader) {
@@ -1173,7 +1172,7 @@ class FutureSalts extends FutureSaltsBase {
     required this.reqMsgId,
     required this.now,
     required this.salts,
-  }) ;
+  });
 
   /// Deserialize.
   factory FutureSalts.deserialize(BinaryReader reader) {
@@ -1243,7 +1242,7 @@ class Pong extends PongBase {
   const Pong({
     required this.msgId,
     required this.pingId,
-  }) ;
+  });
 
   /// Deserialize.
   factory Pong.deserialize(BinaryReader reader) {
@@ -1305,7 +1304,7 @@ class DestroySessionOk extends DestroySessionResBase {
   /// Destroy Session Ok constructor.
   const DestroySessionOk({
     required this.sessionId,
-  }) ;
+  });
 
   /// Deserialize.
   factory DestroySessionOk.deserialize(BinaryReader reader) {
@@ -1358,7 +1357,7 @@ class DestroySessionNone extends DestroySessionResBase {
   /// Destroy Session None constructor.
   const DestroySessionNone({
     required this.sessionId,
-  }) ;
+  });
 
   /// Deserialize.
   factory DestroySessionNone.deserialize(BinaryReader reader) {
@@ -1413,7 +1412,7 @@ class NewSessionCreated extends NewSessionBase {
     required this.firstMsgId,
     required this.uniqueId,
     required this.serverSalt,
-  }) ;
+  });
 
   /// Deserialize.
   factory NewSessionCreated.deserialize(BinaryReader reader) {
@@ -1484,7 +1483,7 @@ class MsgContainer extends MessageContainerBase {
   /// Msg Container constructor.
   const MsgContainer({
     required this.messages,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgContainer.deserialize(BinaryReader reader) {
@@ -1539,7 +1538,7 @@ class Msg extends TlConstructor {
     required this.seqno,
     required this.bytes,
     required this.body,
-  }) ;
+  });
 
   /// Deserialize.
   factory Msg.deserialize(BinaryReader reader) {
@@ -1617,7 +1616,7 @@ class MsgCopy extends MessageCopyBase {
   /// Msg Copy constructor.
   const MsgCopy({
     required this.origMessage,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgCopy.deserialize(BinaryReader reader) {
@@ -1668,7 +1667,7 @@ class GzipPacked extends TlObject {
   /// Gzip Packed constructor.
   const GzipPacked({
     required this.packedData,
-  }) ;
+  });
 
   /// Deserialize.
   factory GzipPacked.deserialize(BinaryReader reader) {
@@ -1719,7 +1718,7 @@ class MsgsAck extends MsgsAckBase {
   /// Msgs Ack constructor.
   const MsgsAck({
     required this.msgIds,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgsAck.deserialize(BinaryReader reader) {
@@ -1772,7 +1771,7 @@ class BadMsgNotification extends BadMsgNotificationBase {
     required this.badMsgId,
     required this.badMsgSeqno,
     required this.errorCode,
-  }) ;
+  });
 
   /// Deserialize.
   factory BadMsgNotification.deserialize(BinaryReader reader) {
@@ -1846,7 +1845,7 @@ class BadServerSalt extends BadMsgNotificationBase {
     required this.badMsgSeqno,
     required this.errorCode,
     required this.newServerSalt,
-  }) ;
+  });
 
   /// Deserialize.
   factory BadServerSalt.deserialize(BinaryReader reader) {
@@ -1926,7 +1925,7 @@ class MsgResendReq extends MsgResendReqBase {
   /// Msg Resend Req constructor.
   const MsgResendReq({
     required this.msgIds,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgResendReq.deserialize(BinaryReader reader) {
@@ -1977,7 +1976,7 @@ class MsgsStateReq extends MsgsStateReqBase {
   /// Msgs State Req constructor.
   const MsgsStateReq({
     required this.msgIds,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgsStateReq.deserialize(BinaryReader reader) {
@@ -2029,7 +2028,7 @@ class MsgsStateInfo extends MsgsStateInfoBase {
   const MsgsStateInfo({
     required this.reqMsgId,
     required this.info,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgsStateInfo.deserialize(BinaryReader reader) {
@@ -2090,7 +2089,7 @@ class MsgsAllInfo extends MsgsAllInfoBase {
   const MsgsAllInfo({
     required this.msgIds,
     required this.info,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgsAllInfo.deserialize(BinaryReader reader) {
@@ -2151,7 +2150,7 @@ class MsgDetailedInfo extends MsgDetailedInfoBase {
     required this.answerMsgId,
     required this.bytes,
     required this.status,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgDetailedInfo.deserialize(BinaryReader reader) {
@@ -2233,7 +2232,7 @@ class MsgNewDetailedInfo extends MsgDetailedInfoBase {
     required this.answerMsgId,
     required this.bytes,
     required this.status,
-  }) ;
+  });
 
   /// Deserialize.
   factory MsgNewDetailedInfo.deserialize(BinaryReader reader) {
@@ -2302,7 +2301,7 @@ class MsgNewDetailedInfo extends MsgDetailedInfoBase {
 /// ID: `f660e1d4`.
 class DestroyAuthKeyOk extends DestroyAuthKeyResBase {
   /// Destroy Auth Key Ok constructor.
-  const DestroyAuthKeyOk() ;
+  const DestroyAuthKeyOk();
 
   /// Deserialize.
   factory DestroyAuthKeyOk.deserialize(BinaryReader reader) {
@@ -2339,7 +2338,7 @@ class DestroyAuthKeyOk extends DestroyAuthKeyResBase {
 /// ID: `0a9f2259`.
 class DestroyAuthKeyNone extends DestroyAuthKeyResBase {
   /// Destroy Auth Key None constructor.
-  const DestroyAuthKeyNone() ;
+  const DestroyAuthKeyNone();
 
   /// Deserialize.
   factory DestroyAuthKeyNone.deserialize(BinaryReader reader) {
@@ -2376,7 +2375,7 @@ class DestroyAuthKeyNone extends DestroyAuthKeyResBase {
 /// ID: `ea109b13`.
 class DestroyAuthKeyFail extends DestroyAuthKeyResBase {
   /// Destroy Auth Key Fail constructor.
-  const DestroyAuthKeyFail() ;
+  const DestroyAuthKeyFail();
 
   /// Deserialize.
   factory DestroyAuthKeyFail.deserialize(BinaryReader reader) {
@@ -2416,7 +2415,7 @@ class ReqPqMulti extends TlMethod {
   /// Req Pq Multi constructor.
   const ReqPqMulti({
     required this.nonce,
-  }) ;
+  });
 
   /// Deserialize.
   factory ReqPqMulti.deserialize(BinaryReader reader) {
@@ -2473,7 +2472,7 @@ class ReqDHParams extends TlMethod {
     required this.q,
     required this.publicKeyFingerprint,
     required this.encryptedData,
-  }) ;
+  });
 
   /// Deserialize.
   factory ReqDHParams.deserialize(BinaryReader reader) {
@@ -2564,7 +2563,7 @@ class SetClientDHParams extends TlMethod {
     required this.nonce,
     required this.serverNonce,
     required this.encryptedData,
-  }) ;
+  });
 
   /// Deserialize.
   factory SetClientDHParams.deserialize(BinaryReader reader) {
@@ -2630,7 +2629,7 @@ class RpcDropAnswer extends TlMethod {
   /// Rpc Drop Answer constructor.
   const RpcDropAnswer({
     required this.reqMsgId,
-  }) ;
+  });
 
   /// Deserialize.
   factory RpcDropAnswer.deserialize(BinaryReader reader) {
@@ -2684,7 +2683,7 @@ class GetFutureSalts extends TlMethod {
   /// Get Future Salts constructor.
   const GetFutureSalts({
     required this.num,
-  }) ;
+  });
 
   /// Deserialize.
   factory GetFutureSalts.deserialize(BinaryReader reader) {
@@ -2738,7 +2737,7 @@ class Ping extends TlMethod {
   /// Ping constructor.
   const Ping({
     required this.pingId,
-  }) ;
+  });
 
   /// Deserialize.
   factory Ping.deserialize(BinaryReader reader) {
@@ -2793,7 +2792,7 @@ class PingDelayDisconnect extends TlMethod {
   const PingDelayDisconnect({
     required this.pingId,
     required this.disconnectDelay,
-  }) ;
+  });
 
   /// Deserialize.
   factory PingDelayDisconnect.deserialize(BinaryReader reader) {
@@ -2856,7 +2855,7 @@ class DestroySession extends TlMethod {
   /// Destroy Session constructor.
   const DestroySession({
     required this.sessionId,
-  }) ;
+  });
 
   /// Deserialize.
   factory DestroySession.deserialize(BinaryReader reader) {
@@ -2912,7 +2911,7 @@ class HttpWait extends TlMethod {
     required this.maxDelay,
     required this.waitAfter,
     required this.maxWait,
-  }) ;
+  });
 
   /// Deserialize.
   factory HttpWait.deserialize(BinaryReader reader) {
@@ -2982,7 +2981,7 @@ class HttpWait extends TlMethod {
 /// ID: `d1435160`.
 class DestroyAuthKey extends TlMethod {
   /// Destroy Auth Key constructor.
-  const DestroyAuthKey() ;
+  const DestroyAuthKey();
 
   /// Deserialize.
   factory DestroyAuthKey.deserialize(BinaryReader reader) {

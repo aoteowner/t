@@ -9,6 +9,7 @@ abstract class BaseType {
   String fromJsonCode(String name) {
     return 'json["$name"]';
   }
+
   String get className;
 
   String get defineType => className;
@@ -61,7 +62,7 @@ final class LabelType extends BaseType {
 
   @override
   String fromJsonCode(String name) {
-    if (this  == dateTimeType) {
+    if (this == dateTimeType) {
       return 'json["$name"] is int ? DateTime.fromMillisecondsSinceEpoch(json["$name"]): DateTime.now()';
     }
     return 'json["$name"]';
@@ -188,7 +189,7 @@ class Constructor extends BaseType {
 
   @override
   String toJsonCode(String name, {String optional = ''}) {
-        return '$name$optional.toJson()';
+    return '$name$optional.toJson()';
   }
 
   @override
@@ -795,6 +796,7 @@ extension ListFieldExt on List<Field> {
 
     return buffer.toString();
   }
+
   String get namedJson {
     final buffer = StringBuffer();
     for (var field in this) {
